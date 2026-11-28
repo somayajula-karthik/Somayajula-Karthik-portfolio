@@ -259,9 +259,9 @@ export default function Skills() {
 
         </div>
 
-        {/* Certifications & Courses */}
+        {/* Courses */}
         <div className="mt-8 border border-blue-500/20 rounded-lg p-8 bg-gradient-to-br from-slate-900/50 to-slate-800/50 backdrop-blur-sm">
-          <h3 className="text-2xl font-bold text-blue-400 mb-6">📚 Courses & Certifications</h3>
+          <h3 className="text-2xl font-bold text-blue-400 mb-6">📚 Courses</h3>
           <div className="grid md:grid-cols-2 gap-6">
             <div>
               <h4 className="font-bold text-gray-300 mb-2">The Complete Full-Stack Web Development Bootcamp | Udemy</h4>
@@ -270,6 +270,19 @@ export default function Skills() {
             <div>
               <h4 className="font-bold text-gray-300 mb-2">100 Days of Code: The Complete Python Pro Bootcamp | Udemy</h4>
               <p className="text-sm text-gray-400">• Python, OOPs, Web Scraping, Selenium, Data Science</p>
+            </div>
+          </div>
+        </div>
+
+        {/* Certificates */}
+        <div className="mt-8 border border-blue-500/20 rounded-lg p-8 bg-gradient-to-br from-slate-900/50 to-slate-800/50 backdrop-blur-sm">
+          <h3 className="text-2xl font-bold text-blue-400 mb-6">📜 Certificates</h3>
+          <div className="grid md:grid-cols-2 gap-3">
+            <div>
+              <h4 className="font-bold text-gray-300 mb-2">Honeywell Future Skills Edge Program | Issued on: October 6th 2026</h4>
+            </div>
+            <div className="flex gap-3 flex-wrap">
+              <a href={`${import.meta.env.BASE_URL}Karthik_Future_Skills_Edge_Program.pdf`} target="_blank" rel="noopener noreferrer">🔗View Certificate</a>
             </div>
           </div>
         </div>
